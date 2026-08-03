@@ -7,4 +7,4 @@
 
 import pandas as pd
 df = pd.read_csv("HRDs.csv")
-df.head()
+print(df.head())
